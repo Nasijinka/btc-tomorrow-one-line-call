@@ -7,7 +7,9 @@
 Entry for the make.fun competition
 [BTC Tomorrow: The Sharpest One-Line Call](https://make.fun/bounty/u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76).
 
-`main.py` (Python 3.13, standard library only) writes one line to
+`main.py` (Python 3.13, standard library only) assembles the call from its
+dated price, catalyst, and stance, validates it against the competition
+gate (a single line of 1-160 characters), and writes it to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). It is
 deterministic: no network, no clock, no randomness.
 
